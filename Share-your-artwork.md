@@ -54,6 +54,4 @@ This guide outlines how to share your work on the platform.
    - Attach your exported work file
    - Attach screenshot of your work
 
-**Additional tips:**
-
 **We encourage you to share your creations and engage with the community!**
