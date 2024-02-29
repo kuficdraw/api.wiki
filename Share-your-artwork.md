@@ -22,6 +22,7 @@
 
 4.**الرفع والإرسال:**
    - أرفق ملف العمل الذي قمت بتصديره من برنامج **KuficDrawPro**
+   - أرفق لقطة شاشة لعملك
 
 **نشجعك على مشاركة إبداعاتك والانخراط مع المجتمع!**
 
@@ -51,6 +52,7 @@ This guide outlines how to share your work on the platform.
 
 4.**Upload and submit:**
    - Attach your exported work file
+   - Attach screenshot of your work
 
 **Additional tips:**
 
